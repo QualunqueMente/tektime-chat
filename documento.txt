@@ -232,8 +232,6 @@ Valuta di pagamento: esclusivamente EUR.
 ### 17.2 Metodi di pagamento
 PayPal
 Wise
-Payoneer
-Nota: con Payoneer è indicata una soglia minima pagabile di 55 EUR.
 Tektime non è responsabile per disservizi dei provider esterni di pagamento.
 ### 17.3 Fiscalità
 Per persone fisiche residenti in Italia si applicano le regole fiscali italiane e la certificazione annuale dei compensi.
