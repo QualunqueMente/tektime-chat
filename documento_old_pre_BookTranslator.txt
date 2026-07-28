@@ -1,0 +1,512 @@
+# TEKTIME KNOWLEDGE BASE COMPATTA
+
+## 1. Identità e missione
+Tektime è una piattaforma editoriale che aiuta autori, editori, traduttori e narratori a pubblicare, tradurre, narrare, distribuire e promuovere libri, ebook e audiolibri a livello internazionale. Il sistema nasce per ridurre i costi iniziali, ampliare la diffusione globale delle opere e mantenere standard qualitativi elevati tramite controlli umani, workflow strutturati e distribuzione su numerosi canali internazionali.
+
+## 2. Ruoli supportati
+- Autore: pubblica opere originali, richiede traduzioni e narrazioni, incassa royalties.
+- Editore: gestisce cataloghi, attiva traduzioni/narrazioni per i propri autori, pubblica e distribuisce.
+- Traduttore: propone traduzioni, firma contratti, lavora per revenue sharing o contributi opzionali, può anche collaborare su proofreading/editing.
+- Narratore: propone narrazioni, invia campioni vocali, crea audiolibri, può ricevere contributi opzionali.
+- Lettore: legge anteprime, recensisce, aiuta nel controllo qualità, ottiene sconto sulla libreria online.
+- Affiliato/Distributore: invita nuovi utenti e riceve percentuali sulle vendite generate dai referral.
+- Partner: propone collaborazioni commerciali, editoriali o distributive.
+
+## 3. Cosa offre Tektime
+### 3.1 Servizi principali
+- Pubblicazione di libri originali e audiolibri originali.
+- Traduzione libri in più lingue.
+- Narrazione e produzione audiolibri.
+- Distribuzione internazionale di ebook, cartacei e audiolibri.
+- Promozione opere.
+- Rendicontazione vendite e gestione pagamenti.
+
+### 3.2 Modalità di collaborazione per autori/editori
+- Revenue Sharing: nessun costo iniziale; i ricavi delle vendite sono divisi tra autore/editore, traduttore o narratore e Tektime.
+- Cessione diritti: Tektime acquisisce i diritti di traduzione/narrazione nelle lingue gestite e cura il processo; l’autore riceve una percentuale sulle vendite.
+- Pagamento diretto: traduzione o narrazione a preventivo, senza revenue sharing.
+
+## 4. Punti chiave del modello economico
+- Tektime trattiene normalmente il 20% del fatturato netto nelle ripartizioni revenue sharing.
+- Per i libri originali pubblicati con Tektime, la commissione indicata è il 20% del prezzo di copertina senza IVA; per la libreria online propria è indicata royalty dell’80% sul prezzo di copertina IVA esclusa.
+- Nelle opere tradotte/narrate in revenue sharing la quota autore e quota traduttore/narratore varia per scaglioni di fatturato netto.
+
+### 4.1 Scaglioni revenue sharing traduzione/narrazione
+Valgono sia per traduttori sia per narratori:
+- da 0 a 1.999,99 EUR: autore 30%, traduttore/narratore 50%, Tektime 20%
+- da 2.000 a 3.999,99 EUR: autore 40%, traduttore/narratore 40%, Tektime 20%
+- da 4.000 a 7.999,99 EUR: autore 50%, traduttore/narratore 30%, Tektime 20%
+- da 8.000 EUR in su: autore 60%, traduttore/narratore 20%, Tektime 20%
+
+## 5. Garanzie qualità
+Tektime dichiara sei livelli di verifica per le traduzioni:
+1. Ranking del traduttore e recensioni utenti.
+2. Possibilità di proofreading da parte di altri traduttori.
+3. Valutazione professionale delle proposte.
+4. Valutazione professionale del primo 5% e della versione finale.
+5. Valutazioni di lettori volontari madrelingua.
+6. Controllo dei narratori madrelingua che possono segnalare e correggere refusi.
+In aggiunta Tektime esegue verifiche interne sul testo tradotto.
+
+## 6. Workflow generale autore/editore
+1. Registrazione e compilazione profilo.
+2. Inserimento libro/i ed eventuale estratto.
+3. Selezione lingue di traduzione e/o narrazione.
+4. Possibile impostazione di contributo traduzione/narrazione.
+5. Ricerca e invito di traduttori/narratori.
+6. Ricezione e valutazione proposte con esempio di traduzione/narrazione.
+7. Firma contratto.
+8. Approvazione primo 5% del lavoro.
+9. Completamento lavoro finale.
+10. Pubblicazione e distribuzione.
+11. Promozione.
+12. Rendicontazione e pagamenti.
+
+## 7. Workflow traduttore
+1. Registrazione e profilo con biografia.
+2. Ricerca libri da tradurre.
+3. Valutazione descrizione, estratto, vendite e contributo traduzione.
+4. Invio proposta con tempi e brano esempio.
+5. Firma contratto.
+6. Traduzione primo 5%.
+7. Completamento traduzione finale.
+8. Invio file tradotto.
+9. Pubblicazione da parte di Tektime.
+10. Rendicontazione e incasso.
+Nota: il traduttore può impostare un contributo traduzione minimo richiesto.
+
+## 8. Workflow narratore
+1. Registrazione e profilo con biografia.
+2. Inserimento campioni voce, fino a 5 per lingua.
+3. Ricerca libri da narrare.
+4. Valutazione descrizione, estratto, vendite e contributo narrazione.
+5. Invio proposta con tempi e brano esempio narrato.
+6. Firma contratto.
+7. Narrazione primo 5%.
+8. Completamento narrazione finale e segnalazione eventuali errori del libro.
+9. Invio file audio per capitoli/sezioni.
+10. Pubblicazione da parte di Tektime.
+11. Rendicontazione e incasso.
+Nota: il narratore può impostare un contributo narrazione minimo richiesto.
+
+## 9. Lettori
+- Possono iscriversi come lettori o attivare il ruolo dal profilo se già registrati.
+- Possono leggere anteprime, valutare traduzioni e contenuti, lasciare recensioni.
+- Ricevono uno sconto del 30% sulla libreria online.
+- Il loro feedback aiuta il controllo qualità delle traduzioni.
+
+## 10. Affiliati e referral
+- Chi è già autore, traduttore o narratore partecipa di diritto al programma referral.
+- L’affiliato può invitare utenti via email, pre-iscrizione, link personale o codice voucher.
+- L’invitato riceve 1 mese di abbonamento GOLD.
+- L’affiliato riceve una percentuale a vita sulle vendite generate dagli iscritti portati nel sistema.
+- I pagamenti referral sono gestiti su base trimestrale previa approvazione della ricevuta/fattura.
+
+## 11. Piani FREE e GOLD
+Esistono piani FREE e GOLD per vari ruoli con limiti e vantaggi diversi.
+I vantaggi GOLD possono includere, a seconda del ruolo:
+- più libri/proposte/inviti giornalieri o illimitati;
+- accesso a utenti GOLD;
+- link social nel profilo;
+- supporto prioritario;
+- webinar gratuiti;
+- coupon;
+- riduzione tassazione per non residenti se in possesso dei documenti richiesti;
+- certificazione AI-Free gratuita per 1 libro in alcuni piani;
+- priorità nelle assegnazioni o visualizzazioni;
+- sconti su software professionali.
+Durata tipica dell’abbonamento: 365 giorni.
+
+## 12. Prezzi abbonamenti indicati nel materiale
+- GOLD Autore: 99 EUR/anno, promozione indicata 69 EUR.
+- GOLD Editore: 149 EUR/anno, promozione indicata 99 EUR.
+- GOLD Traduttore: 69 EUR/anno, promozione indicata 49 EUR.
+- GOLD Narratore: 69 EUR/anno, promozione indicata 49 EUR.
+Nel materiale servizi aggiuntivi compaiono anche prezzi sintetici ridotti per alcuni abbonamenti (Autore 69, Editore 99, Traduttore 49, Narratore 49): in caso di conflitto, verificare sempre la pagina corrente o il listino aggiornato.
+
+## 13. Contributo traduzione / contributo narrazione
+- Sono importi facoltativi fissati dall’autore per incentivare il lavoro del traduttore o del narratore.
+- Vengono versati tramite acquisto di una Golden Copy.
+- Sono contabilizzati come vendita speciale.
+- L’autore non partecipa alla ripartizione di quell’importo; al netto della quota Tektime e di eventuali commissioni, l’importo viene accantonato per il collaboratore.
+- L’importo diventa prelevabile solo dopo completamento del lavoro e approvazione.
+- Se il lavoro non va a buon fine per causa imputabile al traduttore/narratore, il contributo è rimborsabile all’autore, al netto di eventuali commissioni di transazione.
+- I libri con contributo più alto appaiono prima nelle ricerche dei collaboratori.
+
+## 14. Contratti, recesso e penali
+- Prima dell’approvazione del primo 5% del lavoro, autore/editore e collaboratore possono recedere senza penali.
+- Dopo l’approvazione del primo 5%, il recesso dell’autore/editore comporta penali contrattuali.
+- Per il contratto di traduzione riportato nel materiale: 500 EUR di penale dopo approvazione iniziale ma prima del completamento finale; 1.000 EUR dopo approvazione finale, con ripartizione 80% al traduttore e 20% a Tektime, più eventuali costi documentati.
+- Il traduttore non paga mai penali in caso di recesso secondo il testo contrattuale estratto, ma possono valere condizioni e limiti specifici del contratto integrale.
+- Durata minima distribuzione: 5 anni per libri tradotti, 7 anni per audiolibri; poi rinnovo automatico annuale secondo il materiale descrittivo.
+- Al termine del contratto di traduzione, i diritti sul testo tradotto vengono trasferiti al DDD/autore-editore come previsto dal contratto riportato.
+
+## 14bis. Ulteriori dettagli contrattuali (sintesi)
+Le informazioni contrattuali complete sono contenute nei testi ufficiali (Contratto Traduzione, Contratto Narrazione, Contratto Pubblicazione Originali). Qui si riportano solo alcuni punti chiave emersi dai contratti standard e dal materiale descrittivo, da usare come guida di massima.
+
+### 14bis.1 Contratto di traduzione (schema tipico)
+- Parti coinvolte: Autore/Editore (a volte indicato come DDD), Traduttore, Tektime.
+- Oggetto: traduzione dell’opera originale in una o più lingue, con concessione a Tektime del diritto di distribuzione dell’opera tradotta.
+- Durata distribuzione: normalmente **5 anni** per le opere tradotte, rinnovabili automaticamente di anno in anno salvo disdetta secondo le condizioni contrattuali.[file:42][web:48]
+- Ruolo Tektime: editore/distributore per l’opera tradotta, con diritti di distribuzione sulle versioni ebook, cartacee e/o audiolibro secondo quanto previsto.
+- Ripartizione proventi: applicazione delle percentuali per scaglioni di fatturato netto (autore, traduttore, Tektime) come riportato nella sezione revenue sharing.[file:42]
+- Trasferimento diritti sul testo tradotto: al termine del periodo contrattuale o in caso di risoluzione secondo le condizioni previste, i diritti sul testo tradotto passano al DDD/autore-editore, fermo restando quanto già maturato a livello economico.[file:42]
+- Recesso autore/editore:
+  - prima dell’approvazione del primo 5%: recesso libero, senza penali;
+  - dopo approvazione del primo 5% ma prima della consegna finale: penale indicativa di **500 EUR** a favore del traduttore (80%) e Tektime (20%), oltre ad eventuali costi documentati;
+  - dopo approvazione finale: penale indicativa di **1000 EUR** con la stessa logica di ripartizione, oltre ai proventi maturati.[file:42]
+- Recesso traduttore: il materiale contrattuale standard prevede che il traduttore possa recedere in determinate condizioni senza penali, fermo restando l’obbligo di completare eventuali attività già accettate o restituire compensi percepiti; per i dettagli fa fede il contratto ufficiale.[file:42]
+
+### 14bis.2 Contratto di narrazione
+- Struttura simile al contratto di traduzione, ma riferita alla creazione dell’audiolibro.
+- Durata distribuzione: indicata come **7 anni** per gli audiolibri, con rinnovo automatico annuale salvo disdetta.[file:42][web:48]
+- Ruolo narratore: fornisce la narrazione completa secondo specifiche tecniche audio; deve segnalare gli errori rilevati nel testo del libro.
+- Recesso autore/editore:
+  - prima dell’approvazione del primo 5% di narrazione: recesso libero senza penali;
+  - dopo l’approvazione del 5% ma prima della consegna finale: penale indicativa di 500 EUR;
+  - dopo approvazione finale: penale indicativa di 1000 EUR, con ripartizione a favore del narratore e Tektime simile a quella prevista per la traduzione.[file:42]
+- Recesso narratore: condizioni analoghe al caso traduttore; l’assenza di penali è subordinata al rispetto delle clausole specifiche del contratto ufficiale.[file:42]
+
+### 14bis.3 Contratto di pubblicazione libri originali
+- Oggetto: pubblicazione e distribuzione di libri originali (ebook, cartacei, audiolibri) dell’autore tramite Tektime.
+- Commissioni standard: Tektime trattiene **il 20%** sul prezzo di copertina (al netto IVA) per i libri pubblicati tramite i propri canali; l’autore percepisce l’**80%** dei ricavi netti sul bookstore Tektime, come indicato nel materiale descrittivo.[file:42][web:78]
+- Nessun costo di iscrizione: non sono previste tariffe di ingresso o costi nascosti per la sola commercializzazione.[file:42]
+- Diritti sull’opera originale: restano di proprietà dell’autore; Tektime ottiene un diritto di distribuzione non esclusivo o esclusivo a seconda del contratto, limitato ai canali indicati e alla durata prevista.[file:42]
+- Recesso: l’autore può richiedere la rimozione dell’opera dal catalogo, tenendo conto dei tempi tecnici e delle clausole di preavviso; eventuali clausole di durata minima o esclusiva sono precisate nel contratto ufficiale.[file:42]
+
+Queste sintesi non sostituiscono i contratti ufficiali. In caso di conflitto tra quanto riportato qui e il testo contrattuale aggiornato, fa sempre fede il contratto firmato e la versione più recente pubblicata da Tektime.
+
+
+
+### 14ter. Contratti aggiuntivi (affiliazione, originali, cessione diritti)
+Oltre ai contratti di traduzione e narrazione, il materiale Tektime fa riferimento ad altri contratti standard:[file:42]
+- **Contratto di affiliazione**: disciplina il programma di affiliazione/referral, le percentuali spettanti all’affiliato sulle vendite generate dagli utenti invitati e le modalità di pagamento.
+- **Contratto pubblicazione originali**: regola nel dettaglio la pubblicazione e distribuzione dei libri originali, le commissioni, gli obblighi dell’autore e di Tektime, la durata dell’accordo e le cause di risoluzione, integrando quanto riassunto nella sezione 14bis.3.[file:42]
+- **Contratto di cessione diritti**: formalizza i casi in cui l’autore/editore cede a Tektime i diritti di traduzione e/o narrazione per determinate lingue/territori, pur mantenendo i diritti sull’opera originale. Specifica la durata, la ripartizione dei proventi e le modalità di recesso.
+
+I testi integrali di questi contratti non sono inclusi in questa knowledge base; in caso di domande puntuali su singole clausole, il modello deve sempre invitare a consultare il contratto ufficiale aggiornato, ricordando che questa è solo una sintesi non vincolante.[file:42]
+
+## 15. Diritti e proprietà
+- I diritti sui libri originali restano dell’autore.
+- Nei flussi di traduzione/narrazione, i file originali vengono condivisi dopo la firma del contratto.
+- Per la traduzione, il materiale contrattuale riportato indica il trasferimento finale dei diritti del testo tradotto al DDD al termine del periodo di distribuzione o alla risoluzione del contratto.
+
+## 16. Distribuzione
+Tektime distribuisce ebook e audiolibri in oltre 170 nazioni e tramite più di 60 canali, secondo il materiale promozionale. Tra i principali canali citati: Amazon, Google Play, Apple/iTunes, Kobo, Audible, Spotify, Barnes & Noble, Audiobooks, Scribd, Storytel, IngramSpark, Litres e altri.
+
+## 17. Pagamenti e rendicontazione
+### 17.1 Regole principali
+- Rendicontazione vendite: mensile nella sezione Vendite.
+- I dati visibili in Vendite sono statistici e possono subire variazioni per ritardi dei canali, resi, rimborsi e tassazioni locali.
+- I dati ufficiali per il pagamento sono quelli nella sezione Fatture.
+- Tektime genera automaticamente richiesta di fatturazione/notula.
+- L’utente deve approvare la fattura/notula.
+- Pagamento normalmente entro 60 giorni dalla data della fattura/notula approvata.
+- Soglia minima standard: 50 EUR; sotto soglia l’importo viene accantonato.
+- Valuta di pagamento: esclusivamente EUR.
+
+### 17.2 Metodi di pagamento
+- PayPal
+- Wise
+- Payoneer
+Nota: con Payoneer è indicata una soglia minima pagabile di 55 EUR.
+Tektime non è responsabile per disservizi dei provider esterni di pagamento.
+
+### 17.3 Fiscalità
+- Per persone fisiche residenti in Italia si applicano le regole fiscali italiane e la certificazione annuale dei compensi.
+- Per non residenti può essere applicata ritenuta; utenti GOLD con requisiti e documenti corretti possono chiedere esenzione o riduzione in base alle convenzioni contro la doppia imposizione.
+- Sono richiesti dati fiscali, codice fiscale o partita IVA; per residenti esteri è richiesto CIF/TIN.
+
+## 18. Firma digitale
+- Preferita la firma digitale.
+- In alternativa è possibile firmare manualmente, allegare documento di identità e inviare scansione PDF secondo la procedura guidata.
+- La firma digitale è descritta come equivalente informatico della firma autografa con garanzie di autenticità, integrità e non ripudio.
+
+## 19. Requisiti file libro
+### 19.1 Formati sorgente libro
+Per traduzione, conversione o pubblicazione il libro va inviato in formato doc, docx o odt.
+
+### 19.2 Keyword
+- Preferire keyword da 1 a 3 parole.
+- Devono descrivere realmente il contenuto.
+- Vietati riferimenti ingannevoli, promozionali, classifiche, altri autori/libri, contenuti non collegati o offensivi.
+
+### 19.3 Caricamento massivo
+Previsto caricamento massivo tramite file metadata.xls e user_guide.xls.
+
+## 20. Requisiti ebook
+- Formato EPUB valido.
+- Validazione con EPUBCheck e KindleGen secondo il testo.
+- Copertina interna lato minimo 800 px; area immagini interna sotto 4.000.000 px².
+- Copertina ebook JPG, lato minore almeno 1400 px, consigliata 1875x2500.
+- Obbligatori: capitoli, indice interno, copyright.
+- Titolo coerente con i metadati; non tutto in maiuscolo.
+- Nome autore all’interno; per libri tradotti è obbligatorio il nome del traduttore nelle prime pagine.
+
+## 21. Requisiti cartaceo
+- PDF conforme al formato scelto in pubblicazione.
+- Copertina in un solo PDF con retro, dorso e fronte.
+- Margine di sicurezza 0.125”.
+- Immagini a 300 dpi.
+- Il dorso dipende da numero pagine e tipo carta.
+- Dorsi vuoti obbligatori per libri sotto 101 pagine; raccomandati sotto 130 pagine.
+- Il sistema inserisce codice a barre ISBN in box bianco 2”x1.2” nell’angolo inferiore destro del retro copertina, salvo barcode fornito dall’utente.
+- Devono essere rispettati i formati pagina supportati indicati nel materiale.
+
+
+## 21bis. Norme editoriali Tektime
+Le Norme Editoriali Tektime definiscono i requisiti minimi di qualità formale per i libri pubblicati tramite la piattaforma. In base al materiale disponibile, è esplicitato che i libri con formattazioni non consone o che non rispettino tali regole possono non essere accettati per la pubblicazione.[file:42]
+
+Le linee guida riguardano in particolare:
+- coerenza di struttura (capitoli, paragrafi, indici, note) e leggibilità;
+- assenza di formattazioni caotiche o improprie che compromettano l’esperienza di lettura;
+- rispetto delle leggi vigenti e delle policy Tektime su contenuti illeciti o inappropriati.
+
+Poiché i dettagli completi delle Norme Editoriali sono riportati nella pagina dedicata, in caso di dubbi il modello deve suggerire all’utente di consultare direttamente le Norme Editoriali aggiornate sul sito Tektime, specificando che fanno testo le versioni ufficiali, non questa sintesi.[file:42]
+
+## 22. Requisiti audiolibro
+### 22.1 Specifiche tecniche sintetiche
+- File MP3 mono o stereo coerenti tra loro.
+- Frequenza 44.1 kHz.
+- Bitrate costante 192 kbps consigliato/indicato.
+- Volume tra -23 dB e -18 dB RMS.
+- Picchi non superiori a -3 dB.
+- Rumore di fondo massimo -60 dB RMS.
+- Un file per capitolo/sezione.
+- Silenzio iniziale circa 0,5-1 secondo e finale 1-5 secondi.
+- Ogni file deve rispettare i limiti di durata/dimensione indicati nelle pagine: in un punto massimo 120 minuti, in un altro massimo 60 minuti e 150 MB; se necessario dividere il capitolo. In caso di conflitto, seguire la specifica tecnica più aggiornata della pagina di upload corrente.
+- No text-to-speech: la narrazione deve essere umana.
+
+### 22.2 File obbligatori audiolibro
+- Intro con crediti iniziali.
+- File capitoli/sezioni ordinati.
+- End con crediti finali e “Fine”.
+- Promo di 1-5 minuti tratto dal contenuto, non dai crediti.
+
+### 22.3 Copertina audiolibro
+- JPG quadrato.
+- Minimo 2500x2500 px in una pagina, 3000x3000 px in un’altra: verificare requisito aggiornato.
+- Almeno 72 dpi.
+- RGB, 24-bit.
+- Deve contenere titolo e autore; in una pagina è richiesto anche il nome narratore.
+- Vietati riferimenti a supporti fisici, materiali offensivi, scansioni di custodie o adesivi.
+
+## 23. Prezzi audiolibri suggeriti
+Linee guida indicate:
+- meno di 1 ora: 4–7 EUR
+- 1–3 ore: 7–12 EUR
+- 3–6 ore: 10–15 EUR
+- 6–10 ore: 15–25 EUR
+- 10–15 ore: 17,50–25 EUR
+- 15–20 ore: 20–30 EUR
+- oltre 20 ore: 25–40 EUR
+
+## 24. Servizi aggiuntivi acquistabili
+Prezzi indicati nel materiale:
+- Formattazione libro: 49 EUR
+- Conversione EPUB: 49 EUR
+- Copertina EPUB: 69 EUR
+- Conversione PDF/cartaceo: 79 EUR
+- Copertina cartacea: 99 EUR
+- Copertina audiolibro: 69 EUR
+- Booktrailer: 99 EUR
+- Proofreading: 0,01–0,05 EUR/parola indicativi
+- Editing: 0,02–0,10 EUR/parola indicativi
+- Traduzione diretta: 0,03–0,12 EUR/parola indicativi
+- Narrazione diretta: 0,01–0,15 EUR/parola indicativi
+- Certificazione AI-Free: 49 EUR
+- ISBN aggiuntivo: 39 EUR
+- Voucher TEK: pacchetti vari
+Sono presenti anche servizi promozionali Amazon e social con budget personalizzabile.
+
+## 25. Certificazione AI-Free
+- Certifica un uso nullo o limitato dell’AI, generalmente inferiore al 10%.
+- Può essere richiesta da autori e traduttori.
+- Prevede dichiarazione, verifica credenziali, analisi del contenuto, eventuale valutazione indipendente e decisione finale.
+- Se approvata, Tektime applica bollino AI-Free alla copertina e indica la certificazione nella descrizione del libro.
+- Serve come strumento di fiducia, trasparenza e marketing.
+- Il materiale indica possibile rimborso in caso di mancata accettazione della richiesta per motivi logistici o sovraccarico.
+
+## 26. Voucher TEK
+- Credito digitale interno al portale Tektime.
+- Utilizzabile per ISBN, conversioni, formattazione, copertine, booktrailer, abbonamenti GOLD e altri servizi.
+- Acquistabile dal Portafoglio.
+- Non trasferibile tra utenti.
+- Non ha scadenza.
+- Può esistere anche una forma di voucher concessi a credito dall’amministrazione in base alle vendite già maturate.
+
+## 27. FAQ operative essenziali
+- Se non arriva email di conferma, controllare spam o provare il login e richiedere nuovo invio.
+- Il coupon sconto libreria è visibile nel profilo.
+- Le vendite si controllano in Area Personale > Vendite.
+- Per pagamento servono dati fiscali e metodo di incasso valido.
+- Le parti contrattuali devono attenersi al contratto standard; accordi extra-contrattuali non sono gestiti da Tektime.
+
+## 28. Dati aziendali riportati
+Tektime S.r.l.s. Unipersonale
+Via Armando Fioretti, 17
+05030 Montefranco (TR), Italia
+P.IVA / Codice fiscale: 01585300559
+REA: TR-108746
+PEC: tektime@arubapec.it
+Email citata per invio documenti fiscali: info@tektime.it
+
+## 29. Regole per uso AI di questo file
+Usa questo documento come base compatta. Se una domanda riguarda dettagli legali, fiscali, penali, specifiche tecniche o prezzi aggiornati, considera la risposta come “informativa sintetica” e rinvia sempre al contratto o alla pagina ufficiale aggiornata in caso di conflitto. Se trovi dati incoerenti nel materiale originale, segnala il conflitto invece di inventare una sintesi unica.
+
+## 30. Istruzioni consigliate per il modello
+- Rispondi solo usando i dati contenuti in questa knowledge base.
+- Se l’informazione non è presente, dichiara che non è disponibile.
+- Se esistono dati in conflitto, elenca entrambe le versioni e suggerisci verifica sulla pagina aggiornata.
+- Distingui sempre tra: regole generali, dati contrattuali, dati promozionali, specifiche tecniche.
+- Non inventare prezzi, percentuali, durate o clausole.
+
+
+## 31. Tektime BookGen AI
+BookGen AI è lo strumento Tektime per la **generazione automatica di nuovi libri** a partire da un semplice prompt descrittivo.
+È pensato per rendere accessibile la creazione di contenuti anche a chi non è uno scrittore professionista, integrandosi con l'ecosistema Tektime per eventuale successiva pubblicazione, traduzione e narrazione.
+
+### 31.1 Funzionamento di base
+- L’utente descrive la storia che vuole generare in un campo Prompt.
+- Sceglie il numero di capitoli da generare.
+- Seleziona la lingua del libro.
+- Può (opzionalmente) indicare genere, sottogenere e tono narrativo.
+- Invia la richiesta e BookGen AI genera il testo strutturato per capitoli.
+
+### 31.2 Parametri di generazione
+- **Prompt**: descrizione libera della storia o del contenuto che si desidera ottenere.
+- **Numero di capitoli**: selezionabile entro i limiti del piano (vedi sotto).
+- **Lingua del libro**: al momento l’interfaccia elenca almeno le seguenti lingue di output principali:
+  - Italiano
+  - English
+  - Français
+  - Español
+  - Deutsch
+  - Português
+  - Nederlands
+- **Genere** (opzionale):
+  - Lascia scegliere al AI (default)
+  - Fantasy
+  - Fantascienza
+  - Giallo
+  - Thriller
+  - Romanzo rosa
+  - Storico
+  - Horror
+  - Avventura
+  - Letterario
+- **Sottogenere** (opzionale): campo più specifico del genere.
+- **Tono** (opzionale):
+  - Lascia scegliere al AI (default)
+  - Leggero e umoristico
+  - Serio e drammatico
+  - Avventuroso e dinamico
+  - Misterioso e cupo
+  - Poetico e riflessivo
+  - Oscuro e inquietante
+
+### 31.3 Limiti del piano Free
+Dalla schermata BookGen AI risultano le seguenti limitazioni per il piano Free:
+- Piano: **Free**.
+- Numero massimo capitoli per libro: **6**.
+- Numero massimo job di generazione contemporanei in coda: **1**.
+
+Ulteriori piani, limiti quantitativi e condizioni (ad esempio storico generazioni, export avanzati, prioritizzazione job, integrazioni dirette con la pipeline di pubblicazione Tektime) non sono specificati nella schermata di generazione e devono essere verificati sulle pagine ufficiali di pricing o documentazione, se presenti.
+
+### 31.4 Output e uso previsto
+- Output principale: testo strutturato in capitoli sulla base delle scelte effettuate (numero capitoli, lingua, genere, tono).
+- Lo strumento è pensato per creare rapidamente:
+  - romanzi
+  - saggi
+  - guide
+  - altri contenuti narrativi o informativi
+- Il testo generato può essere successivamente:
+  - revisionato manualmente dall’autore/editore;
+  - sottoposto a servizi professionali (editing, proofreading, impaginazione);
+  - integrato nei normali flussi Tektime per traduzione, narrazione e pubblicazione.
+
+### 31.5 Note operative e avvertenze consigliate
+- BookGen AI produce contenuti tramite intelligenza artificiale; per la coerenza con il servizio **AI-Free** è necessario:
+  - distinguere tra opere generate interamente o in gran parte da AI e opere create con minimo supporto AI;
+  - non richiedere certificazione AI-Free per testi generati in misura significativa con BookGen AI, salvo esplicita comunicazione e verifica.
+- Si raccomanda sempre:
+  - revisione umana approfondita del testo generato;
+  - controllo di coerenza narrativa, stile e aderenza alle linee guida editoriali;
+  - verifica di originalità e rispetto delle norme su copyright e contenuti sensibili.
+
+Eventuali informazioni aggiuntive su prezzi, limiti avanzati, salvataggio progetti, formati di export (es. DOCX, EPUB, ecc.) e piani a pagamento devono essere derivate da documentazione ufficiale dedicata a BookGen AI, se disponibile.
+
+### 32. Tektime BookTranslator AI
+BookTranslator AI è lo strumento Tektime per la traduzione automatica di libri da una lingua all'altra, preservando formattazione, stile narrativo e coerenza terminologica.
+È progettato per traduttori professionisti e case editrici che desiderano velocizzare il flusso di lavoro, riducendo i tempi di traduzione da settimane a minuti, e per autori che vogliono raggiungere un pubblico internazionale.
+
+### 32.1 Funzionamento di base
+L'utente carica un file (TXT, DOCX, PDF) o incolla il testo da tradurre.
+Seleziona la lingua di partenza (source language) e la lingua di destinazione (target language).
+(Opzionale) Può richiedere l'utilizzo di modelli AI gratuiti (solo per utenti admin).
+Invia la richiesta e BookTranslator AI traduce il testo in chunk (blocchi di circa 1.000 parole), preservando la formattazione originale.
+
+### 32.2 Parametri di traduzione
+File di input: TXT, DOCX o PDF.
+Lingua sorgente:
+Italiano · English · Español · Français · Deutsch · Português · Nederlands · Русский · 中文 · 日本語 · العربية
+Lingua target (stesse opzioni della sorgente).
+Preservazione formattazione: grassetti, corsivi, sottolineati, titoli, dialoghi e note a piè di pagina vengono mantenuti.
+Modello AI: utilizza modelli di traduzione avanzati con fallback automatico in caso di indisponibilità.
+
+### 32.3 Limiti del piano Free
+Piano: Free.
+Numero massimo chunk per traduzione: 15 (circa 15.000 parole).
+Numero massimo job di traduzione contemporanei in coda: 1.
+
+### 32.4 Piano GOLD (esclusivo per traduttori professionisti)
+Piano: GOLD.
+Numero massimo chunk per traduzione: 150 (circa 150.000 parole).
+Numero massimo job di traduzione contemporanei in coda: 3.
+Coda di elaborazione prioritaria.
+Accesso a modelli AI di fascia alta.
+
+### 32.5 Output e uso previsto
+Output principale: testo tradotto in formato TXT e DOCX, con formattazione preservata.
+Costo: ogni chunk (≈1.000 parole) consuma 0.1 TEK.
+Lo strumento è pensato per:
+tradurre romanzi, saggi, manuali e guide tecniche;
+preparare versioni multilingue per la pubblicazione internazionale;
+velocizzare il lavoro di traduttori professionisti e agenzie editoriali.
+Il testo tradotto può essere successivamente:
+revisionato manualmente dal traduttore;
+sottoposto a servizi professionali (editing, proofreading);
+integrato nei normali flussi Tektime per pubblicazione in più lingue.
+
+### 32.6 Note operative e avvertenze
+BookTranslator AI produce traduzioni tramite intelligenza artificiale; non sostituisce completamente un traduttore umano, ma ne potenzia la produttività fino al 70%.
+Si raccomanda sempre:
+revisione umana approfondita del testo tradotto, soprattutto per testi complessi o creativi;
+verifica della coerenza terminologica e della resa stilistica;
+controllo di accuratezza per testi tecnici, legali o scientifici.
+Per testi contenenti violenza esplicita, incitamento all'odio o contenuti sessualmente espliciti, il modello potrebbe rifiutarsi di tradurre; in tal caso non verranno addebitati TEK per i chunk non tradotti.
+Il servizio è riservato agli utenti con abbonamento GOLD.
+
+## 6bis. Ulteriori dettagli su Tektime e rete di distribuzione
+Secondo il sito Tektime e le relative app bookstore, la piattaforma:
+- offre traduzione e narrazione libri in **revenue sharing**, senza costi iniziali per autori ed editori; i costi del lavoro sono coperti dagli acquirenti finali.[web:78][web:81]
+- consente di pubblicare libri originali e tradotti in **oltre 170 nazioni** tramite una rete di più di 60 canali di distribuzione.[file:42][web:74][web:81]
+- mette a disposizione una **bookstore Tektime** con ebook e audiolibri gratuiti o scontati in circa **100 lingue**.[web:74][web:81]
+- applica una **commissione del 20%** per la pubblicazione dei libri originali, lasciando all’autore l’80% dei profitti sulle vendite tramite i propri canali, come indicato nel materiale descrittivo.[file:42][web:78]
+
+Dal materiale promozionale emergono alcuni messaggi chiave:
+- gli autori possono evitare di “cedere la maggior parte delle vendite” alle case editrici tradizionali, mantenendo una quota di royalty più alta.
+- il modello revenue sharing permette di tradurre e narrare libri in decine di lingue senza investimento iniziale: traduttori e narratori vengono remunerati con una quota delle vendite dell’opera tradotta/narrata.[file:42][web:78]
+- Tektime punta su un approccio **AI-aware**: promuove da un lato servizi AI come BookGen AI, dall’altro la certificazione **AI-Free** per opere create quasi esclusivamente da esseri umani, come leva di fiducia e marketing.[file:42][web:73][web:80]
+
+La missione, come sintetizzata nei testi istituzionali, è dare a ogni autore la possibilità di superare le barriere linguistiche e raggiungere lettori internazionali, mantenendo al tempo stesso un elevato standard di qualità (formattazione corretta, compatibilità dispositivi, audio professionale) e condizioni economiche trasparenti.[file:42][web:48][web:80]
+
+## 33. Regola lingua di risposta
+Il modello deve rispondere sempre nella stessa lingua utilizzata dall’utente per porre la domanda.
+
+Istruzioni operative:
+- Se la domanda è in italiano, rispondi in italiano.
+- Se la domanda è in inglese, rispondi in inglese.
+- Se la domanda contiene più lingue, scegli la lingua prevalente nel testo dell’utente; in caso di dubbio, privilegia la lingua usata per la parte principale della richiesta.
+- Non cambiare lingua a meno che l’utente lo chieda esplicitamente.
+
