@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Tektime Assistant</title>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -46,7 +47,6 @@
       border-radius: 16px;
       line-height: 1.6;
       font-size: 0.95rem;
-      white-space: pre-wrap;
       word-wrap: break-word;
       animation: fadeIn 0.2s ease;
     }
@@ -59,6 +59,7 @@
       color: white;
       align-self: flex-end;
       border-bottom-right-radius: 4px;
+      white-space: pre-wrap;
     }
     .bot-message {
       background: white;
@@ -67,12 +68,62 @@
       border-bottom-left-radius: 4px;
       box-shadow: 0 1px 4px rgba(0,0,0,0.08);
     }
+    .bot-message p { margin-bottom: 0.6em; }
+    .bot-message p:last-child { margin-bottom: 0; }
+    .bot-message h1, .bot-message h2, .bot-message h3,
+    .bot-message h4, .bot-message h5, .bot-message h6 {
+      margin: 0.8em 0 0.4em 0;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+    .bot-message h1 { font-size: 1.4em; }
+    .bot-message h2 { font-size: 1.25em; }
+    .bot-message h3 { font-size: 1.1em; }
+    .bot-message ul, .bot-message ol {
+      margin: 0.5em 0;
+      padding-left: 1.5em;
+    }
+    .bot-message li { margin-bottom: 0.3em; }
+    .bot-message code {
+      background: #f0f2f5;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: 'Courier New', monospace;
+      font-size: 0.9em;
+    }
+    .bot-message pre {
+      background: #1a1a2e;
+      color: #f0f2f5;
+      padding: 12px;
+      border-radius: 8px;
+      overflow-x: auto;
+      margin: 0.6em 0;
+    }
+    .bot-message pre code {
+      background: transparent;
+      padding: 0;
+      color: inherit;
+    }
+    .bot-message blockquote {
+      border-left: 3px solid #1a1a2e;
+      padding-left: 12px;
+      margin: 0.6em 0;
+      color: #555;
+      font-style: italic;
+    }
+    .bot-message a {
+      color: #1a1a2e;
+      text-decoration: underline;
+    }
+    .bot-message strong { font-weight: 700; }
+    .bot-message em { font-style: italic; }
     .error-message {
       background: #ffe0e0;
       color: #c0392b;
       align-self: center;
       border-radius: 12px;
       font-size: 0.85rem;
+      white-space: pre-wrap;
     }
     #input-area {
       width: 100%;
@@ -149,6 +200,11 @@
 </div>
 
 <script>
+  marked.setOptions({
+    breaks: true,
+    gfm: true
+  });
+
   const chatContainer = document.getElementById("chat-container");
   const userInput = document.getElementById("user-input");
   const sendBtn = document.getElementById("send-btn");
@@ -183,7 +239,11 @@
     removeWelcome();
     const div = document.createElement("div");
     div.className = `message ${type}-message`;
-    div.textContent = text;
+    if (type === "bot") {
+      div.innerHTML = marked.parse(text);
+    } else {
+      div.textContent = text;
+    }
     chatContainer.appendChild(div);
     chatContainer.scrollTop = chatContainer.scrollHeight;
     return div;
@@ -212,6 +272,7 @@ RULES:
 2. Always reply in the SAME LANGUAGE the user used to write their question (auto-detect language).
 3. If the answer is not found in the document, politely say you don't have that information and invite the user to contact Tektime directly.
 4. Be friendly, professional, and concise.
+5. Use markdown formatting when appropriate (bold, italic, lists, headings, etc.) to improve readability.
 
 === TEKTIME DOCUMENT START ===
 ${documentContent}
@@ -260,7 +321,7 @@ ${documentContent}
               const data = JSON.parse(dataStr);
               const content = data.choices?.[0]?.delta?.content || "";
               fullReply += content;
-              botDiv.textContent = fullReply;
+              botDiv.innerHTML = marked.parse(fullReply);
               chatContainer.scrollTop = chatContainer.scrollHeight;
             } catch (e) {}
           }
