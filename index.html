@@ -125,6 +125,29 @@
       font-size: 0.85rem;
       white-space: pre-wrap;
     }
+    .typing-indicator {
+      display: flex;
+      gap: 5px;
+      padding: 14px 18px;
+      background: white;
+      border-radius: 16px;
+      border-bottom-left-radius: 4px;
+      align-self: flex-start;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    }
+    .typing-indicator span {
+      width: 8px;
+      height: 8px;
+      background: #999;
+      border-radius: 50%;
+      animation: bounce 1.2s infinite;
+    }
+    .typing-indicator span:nth-child(2) { animation-delay: 0.2s; }
+    .typing-indicator span:nth-child(3) { animation-delay: 0.4s; }
+    @keyframes bounce {
+      0%, 60%, 100% { transform: translateY(0); }
+      30% { transform: translateY(-6px); }
+    }
     #input-area {
       width: 100%;
       max-width: 800px;
@@ -249,6 +272,21 @@
     return div;
   }
 
+  function showTyping() {
+    removeWelcome();
+    const div = document.createElement("div");
+    div.className = "typing-indicator";
+    div.id = "typing";
+    div.innerHTML = "<span></span><span></span><span></span>";
+    chatContainer.appendChild(div);
+    chatContainer.scrollTop = chatContainer.scrollHeight;
+  }
+
+  function removeTyping() {
+    const t = document.getElementById("typing");
+    if (t) t.remove();
+  }
+
   async function sendMessage() {
     const text = userInput.value.trim();
     if (!text) return;
@@ -262,6 +300,7 @@
     userInput.value = "";
     userInput.style.height = "auto";
     sendBtn.disabled = true;
+    showTyping();
 
     conversationHistory.push({ role: "user", content: text });
 
@@ -283,12 +322,6 @@ ${documentContent}
       ...conversationHistory
     ];
 
-    removeWelcome();
-    const botDiv = document.createElement("div");
-    botDiv.className = "message bot-message";
-    chatContainer.appendChild(botDiv);
-    chatContainer.scrollTop = chatContainer.scrollHeight;
-
     try {
       const res = await fetch("/api/chat", {
         method: "POST",
@@ -304,38 +337,42 @@ ${documentContent}
       const reader = res.body.getReader();
       const decoder = new TextDecoder();
       let fullReply = "";
+      let buffer = "";
 
       while (true) {
         const { done, value } = await reader.read();
         if (done) break;
-        
-        const chunk = decoder.decode(value, { stream: true });
-        const lines = chunk.split("\n");
-        
+        buffer += decoder.decode(value, { stream: true });
+        const lines = buffer.split("\n");
+        buffer = lines.pop();
         for (const line of lines) {
           if (line.startsWith("data: ")) {
             const dataStr = line.slice(6).trim();
             if (dataStr === "[DONE]") continue;
-            
             try {
               const data = JSON.parse(dataStr);
               const content = data.choices?.[0]?.delta?.content || "";
               fullReply += content;
-              botDiv.innerHTML = marked.parse(fullReply);
-              chatContainer.scrollTop = chatContainer.scrollHeight;
             } catch (e) {}
           }
         }
       }
 
-      conversationHistory.push({ role: "assistant", content: fullReply });
+      removeTyping();
+      if (fullReply) {
+        addMessage(fullReply, "bot");
+        conversationHistory.push({ role: "assistant", content: fullReply });
+      } else {
+        addMessage("⚠️ Risposta vuota dal modello.", "error");
+      }
+
       if (conversationHistory.length > 20) {
         conversationHistory = conversationHistory.slice(-20);
       }
 
     } catch (e) {
-      botDiv.textContent = "⚠️ Errore: " + e.message;
-      botDiv.className = "message error-message";
+      removeTyping();
+      addMessage("⚠️ Errore: " + e.message, "error");
       conversationHistory.pop();
     } finally {
       sendBtn.disabled = false;
