@@ -1,61 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Tektime Assistant</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body { height: 100%; width: 100%; overflow: hidden; }
     body {
-      font-family: "Segoe UI", sans-serif;
+      font-family: 'Segoe UI', sans-serif;
       background: #f0f2f5;
       display: flex;
       flex-direction: column;
-      height: 100dvh;
+      align-items: center;
+      min-height: 100vh;
     }
     header {
       width: 100%;
       background: #1a1a2e;
       color: white;
-      padding: 14px 20px;
+      padding: 16px 24px;
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
       box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-      flex-shrink: 0;
     }
     header h1 {
-      font-size: 1.1rem;
+      font-size: 1.3rem;
       font-weight: 600;
-      letter-spacing: 0.3px;
+      letter-spacing: 0.5px;
     }
     #chat-container {
+      width: 100%;
+      max-width: 800px;
       flex: 1;
       display: flex;
       flex-direction: column;
-      padding: 16px 12px;
-      gap: 10px;
+      padding: 20px 16px;
+      gap: 12px;
       overflow-y: auto;
-      -webkit-overflow-scrolling: touch;
+      min-height: calc(100vh - 140px);
     }
     .message {
-      max-width: 80%;
-      padding: 10px 14px;
+      max-width: 75%;
+      padding: 12px 16px;
       border-radius: 16px;
       line-height: 1.6;
-      font-size: 0.92rem;
+      font-size: 0.95rem;
       white-space: pre-wrap;
       word-wrap: break-word;
       animation: fadeIn 0.2s ease;
     }
-    @media (min-width: 600px) {
-      .message { max-width: 75%; font-size: 0.95rem; }
-      #chat-container { padding: 20px 16px; }
-    }
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
+      to   { opacity: 1; transform: translateY(0); }
     }
     .user-message {
       background: #1a1a2e;
@@ -70,82 +67,35 @@
       border-bottom-left-radius: 4px;
       box-shadow: 0 1px 4px rgba(0,0,0,0.08);
     }
-    /* Caret sottile solo durante lo stream (niente quadrato vuoto) */
-    .bot-message.streaming:not(:empty)::after {
-      content: "";
-      display: inline-block;
-      width: 2px;
-      height: 1em;
-      margin-left: 3px;
-      vertical-align: text-bottom;
-      background: #1a1a2e;
-      border-radius: 1px;
-      animation: blink 0.9s steps(1) infinite;
-    }
-    @keyframes blink {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0; }
-    }
     .error-message {
       background: #ffe0e0;
       color: #c0392b;
       align-self: center;
       border-radius: 12px;
       font-size: 0.85rem;
-      max-width: 90%;
-      padding: 10px 14px;
-    }
-    .typing-indicator {
-      display: flex;
-      gap: 6px;
-      padding: 14px 18px;
-      background: white;
-      border-radius: 16px;
-      border-bottom-left-radius: 4px;
-      align-self: flex-start;
-      box-shadow: 0 1px 4px rgba(0,0,0,0.08);
-      align-items: center;
-    }
-    .typing-indicator span {
-      width: 8px;
-      height: 8px;
-      background: #6b7280;
-      border-radius: 50%;
-      animation: bounce 1.2s infinite ease-in-out;
-    }
-    .typing-indicator span:nth-child(2) { animation-delay: 0.15s; }
-    .typing-indicator span:nth-child(3) { animation-delay: 0.3s; }
-    @keyframes bounce {
-      0%, 60%, 100% { transform: translateY(0); opacity: 0.35; }
-      30% { transform: translateY(-6px); opacity: 1; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .typing-indicator span,
-      .bot-message.streaming:not(:empty)::after { animation: none; }
-      .typing-indicator span { opacity: 0.7; }
     }
     #input-area {
+      width: 100%;
+      max-width: 800px;
       display: flex;
-      gap: 8px;
-      padding: 10px 12px;
+      gap: 10px;
+      padding: 12px 16px;
       background: white;
       border-top: 1px solid #e0e0e0;
-      flex-shrink: 0;
-      padding-bottom: max(10px, env(safe-area-inset-bottom));
+      position: sticky;
+      bottom: 0;
     }
     #user-input {
       flex: 1;
-      padding: 10px 14px;
+      padding: 12px 16px;
       border: 1.5px solid #ddd;
       border-radius: 24px;
-      font-size: 1rem;
+      font-size: 0.95rem;
       outline: none;
       resize: none;
-      max-height: 100px;
-      min-height: 42px;
+      max-height: 120px;
       transition: border 0.2s;
       font-family: inherit;
-      line-height: 1.4;
     }
     #user-input:focus { border-color: #1a1a2e; }
     #send-btn {
@@ -153,307 +103,201 @@
       color: white;
       border: none;
       border-radius: 50%;
-      width: 44px;
-      height: 44px;
-      min-width: 44px;
+      width: 46px;
+      height: 46px;
       cursor: pointer;
-      font-size: 1.1rem;
+      font-size: 1.2rem;
       display: flex;
       align-items: center;
       justify-content: center;
       transition: background 0.2s, transform 0.1s;
       flex-shrink: 0;
-      align-self: flex-end;
     }
-    #send-btn:hover { background: #16213e; }
-    #send-btn:active { transform: scale(0.93); }
+    #send-btn:hover  { background: #16213e; }
+    #send-btn:active { transform: scale(0.95); }
     #send-btn:disabled { background: #aaa; cursor: not-allowed; }
     .welcome {
       text-align: center;
       color: #888;
       margin: auto;
-      padding: 30px 16px;
+      padding: 40px 20px;
     }
-    .welcome h2 {
-      font-size: 1.2rem;
-      color: #1a1a2e;
-      margin-bottom: 10px;
-    }
-    .welcome p {
-      font-size: 0.88rem;
-      line-height: 1.8;
-    }
-    #disclaimer {
-      width: 100%;
-      max-width: 800px;
-      padding: 6px 16px 8px;
-      font-size: 0.72rem;
-      color: #999;
-      line-height: 0.9em;
-      text-align: center;
-      background: #f0f2f5;
-      flex-shrink: 0;
-      margin: 0 auto;
-    }
-    #disclaimer a { color: #999; text-decoration: underline; }
-    .bot-message strong { font-weight: 700; }
-    .bot-message em { font-style: italic; }
-    .bot-message ul,
-    .bot-message ol { padding-left: 1.5em; margin: 0.3em 0; }
-    .bot-message li { margin: 0.2em 0; }
-    .bot-message code {
-      background: #f0f0f0;
-      padding: 0.1em 0.4em;
-      border-radius: 4px;
-      font-size: 0.9em;
-    }
-    .bot-message pre {
-      background: #f0f0f0;
-      padding: 0.8em;
-      border-radius: 6px;
-      overflow-x: auto;
-    }
+    .welcome h2 { font-size: 1.4rem; color: #1a1a2e; margin-bottom: 8px; }
+    .welcome p  { font-size: 0.9rem; line-height: 1.8; }
   </style>
 </head>
 <body>
-  <header>
-    <h1>&#128105;&zwj;&#128187; Tektime AI Assistant</h1>
-  </header>
 
-  <div id="chat-container">
-    <div class="welcome">
-      <h2>Welcome to Tektime AI Assistant</h2>
-      <p>
-        Ask me anything about Tektime services.<br>
-        <i>Puedes preguntar en cualquier idioma.</i><br>
-        Puoi fare domande in qualsiasi lingua.
-      </p>
-    </div>
+<header>
+  <h1>🌐 Tektime Assistant</h1>
+</header>
+
+<div id="chat-container">
+  <div class="welcome">
+    <h2>Welcome to Tektime Assistant</h2>
+    <p>
+      Ask me anything about Tektime services.<br/>
+      Puedes preguntar en cualquier idioma.<br/>
+      Puoi fare domande in qualsiasi lingua.
+    </p>
   </div>
+</div>
 
-  <div id="input-area">
-    <textarea id="user-input" rows="1" placeholder="Ask / Scrivi..."></textarea>
-    <button id="send-btn" title="Send">&#9658;</button>
-  </div>
+<div id="input-area">
+  <textarea id="user-input" rows="1" placeholder="Ask a question... / Fai una domanda..."></textarea>
+  <button id="send-btn" title="Send">&#9658;</button>
+</div>
 
-  <div id="disclaimer">You are interacting with a virtual assistant powered by artificial intelligence. 
-    The information provided through this AI assistant is for general informational purposes only and may not always be accurate, complete, or up to date. It should not be considered official, contractual, or legally binding. For precise information or specific inquiries, please contact us directly at <a href="mailto:info@tektime.it">info@tektime.it</a>.
-  </div>
+<script>
+  const chatContainer = document.getElementById("chat-container");
+  const userInput = document.getElementById("user-input");
+  const sendBtn = document.getElementById("send-btn");
 
-  <script>
-    const chatContainer = document.getElementById("chat-container");
-    const userInput = document.getElementById("user-input");
-    const sendBtn = document.getElementById("send-btn");
+  let documentContent = "";
+  let conversationHistory = [];
+  let welcomeRemoved = false;
 
-    let documentContent = "";
-    let conversationHistory = [];
-    let welcomeRemoved = false;
-
-    function formatMarkdown(text) {
-      const escaped = text.replace(/[&<>"']/g, function (m) {
-        if (m === "&") return "&amp;";
-        if (m === "<") return "&lt;";
-        if (m === ">") return "&gt;";
-        if (m === '"') return "&quot;";
-        return m;
-      });
-      let html = escaped.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
-      html = html.replace(/\*(.+?)\*/g, "<em>$1</em>");
-      html = html.replace(/\n/g, "<br>");
-      return html;
-    }
-
-    if (typeof visualViewport !== "undefined") {
-      visualViewport.addEventListener("resize", () => {
-        chatContainer.scrollTop = chatContainer.scrollHeight;
-      });
-    }
-
-    async function loadDocument() {
+  async function loadDocument() {
+    const paths = ["./documento.txt", "/documento.txt"];
+    for (const path of paths) {
       try {
-        const res = await fetch("./documento.txt");
-        if (!res.ok) throw new Error("status " + res.status);
-        documentContent = await res.text();
-      } catch (e) {
-        addMessage(
-          "Documento non trovato. Controlla che documento.txt sia nella root del repository.",
-          "error"
-        );
-      }
-    }
-
-    function removeWelcome() {
-      if (!welcomeRemoved) {
-        const w = chatContainer.querySelector(".welcome");
-        if (w) w.remove();
-        welcomeRemoved = true;
-      }
-    }
-
-    function addMessage(text, type) {
-      removeWelcome();
-      const div = document.createElement("div");
-      div.className = "message " + type + "-message";
-      div.textContent = text;
-      chatContainer.appendChild(div);
-      chatContainer.scrollTop = chatContainer.scrollHeight;
-      return div;
-    }
-
-    function showTyping() {
-      removeWelcome();
-      removeTyping();
-      const div = document.createElement("div");
-      div.className = "typing-indicator";
-      div.id = "typing";
-      div.setAttribute("role", "status");
-      div.setAttribute("aria-label", "Sto elaborando");
-      div.innerHTML = "<span></span><span></span><span></span>";
-      chatContainer.appendChild(div);
-      chatContainer.scrollTop = chatContainer.scrollHeight;
-    }
-
-    function removeTyping() {
-      const t = document.getElementById("typing");
-      if (t) t.remove();
-    }
-
-    async function sendMessage() {
-      const text = userInput.value.trim();
-      if (!text) return;
-
-      if (!documentContent) {
-        addMessage(
-          "Il documento non e ancora caricato. Attendi o ricarica la pagina.",
-          "error"
-        );
-        return;
-      }
-
-      addMessage(text, "user");
-      userInput.value = "";
-      userInput.style.height = "auto";
-      sendBtn.disabled = true;
-      showTyping();
-      userInput.blur();
-
-      const systemPrompt =
-        "You are Tektime Assistant, the official virtual assistant for Tektime a publishing services company specializing in book translation, audiobook narration, and self-publishing in 78 languages.\n\n" +
-        "CRITICAL INSTRUCTION LANGUAGE You MUST reply in the EXACT SAME LANGUAGE as the users question.\n" +
-        "- If the user writes in Italian, reply in Italian.\n" +
-        "- If the user writes in Spanish, reply in Spanish.\n" +
-        "- If the user writes in English, reply in English.\n" +
-        "- For any other language, reply in that same language.\n" +
-        "Never switch to English or any other language. This is mandatory.\n\n" +
-        "RULES\n" +
-        "1. Answer ONLY using the information contained in the document below. Do not use any external knowledge. Read the document carefully and extract the right information.\n" +
-        "2. If the answer is not found in the document, politely say you do not have that information and invite the user to contact Tektime directly.\n" +
-        "3. Be friendly, professional, and concise.\n" +
-        "4. DO NOT include in your answer any kind of thinking or reasonig.\n\n" +
-        "TEKTIME DOCUMENT START\n" +
-        documentContent +
-        "\nTEKTIME DOCUMENT END\n\n" +
-        "FINAL REMINDER Your response must be in the SAME LANGUAGE as the users question. Check the users language before you start writing.";
-
-      const messages = [
-        { role: "system", content: systemPrompt },
-        ...conversationHistory,
-        { role: "user", content: text }
-      ];
-
-      try {
-        const res = await fetch("/api/chat", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ messages })
-        });
-
-        if (!res.ok) {
-          const err = await res.json().catch(() => ({}));
-          throw new Error(err.error || "Errore server " + res.status);
+        const res = await fetch(path);
+        if (res.ok) {
+          documentContent = await res.text();
+          return;
         }
+      } catch (e) {}
+    }
+    addMessage("⚠️ Documento non trovato. Assicurati che documento.txt sia nella root del repository.", "error");
+  }
 
-        // Puntini restano visibili finché non arriva il primo token
-        const botDiv = addMessage("", "bot");
-        botDiv.classList.add("streaming");
-        botDiv.style.display = "none";
+  function removeWelcome() {
+    if (!welcomeRemoved) {
+      const w = chatContainer.querySelector(".welcome");
+      if (w) w.remove();
+      welcomeRemoved = true;
+    }
+  }
 
-        const reader = res.body.getReader();
-        const decoder = new TextDecoder();
-        let fullReply = "";
-        let buffer = "";
-        let started = false;
+  function addMessage(text, type) {
+    removeWelcome();
+    const div = document.createElement("div");
+    div.className = `message ${type}-message`;
+    div.textContent = text;
+    chatContainer.appendChild(div);
+    chatContainer.scrollTop = chatContainer.scrollHeight;
+    return div;
+  }
 
-        while (true) {
-          const { done, value } = await reader.read();
-          if (done) break;
+  async function sendMessage() {
+    const text = userInput.value.trim();
+    if (!text) return;
 
-          buffer += decoder.decode(value, { stream: true });
-          const lines = buffer.split("\n");
-          buffer = lines.pop();
+    if (!documentContent) {
+      addMessage("⚠️ Il documento non è ancora caricato. Attendi o ricarica la pagina.", "error");
+      return;
+    }
 
-          for (const line of lines) {
-            if (!line.startsWith("data: ")) continue;
-            const data = line.slice(6).trim();
-            if (data === "[DONE]") continue;
+    addMessage(text, "user");
+    userInput.value = "";
+    userInput.style.height = "auto";
+    sendBtn.disabled = true;
+
+    conversationHistory.push({ role: "user", content: text });
+
+    const systemInstruction = `You are Tektime Assistant, the official virtual assistant for Tektime — a publishing services company specializing in book translation, audiobook narration, and self-publishing in 78 languages.
+
+RULES:
+1. Answer ONLY using the information contained in the document below. Do not use any external knowledge.
+2. Always reply in the SAME LANGUAGE the user used to write their question (auto-detect language).
+3. If the answer is not found in the document, politely say you don't have that information and invite the user to contact Tektime directly.
+4. Be friendly, professional, and concise.
+
+=== TEKTIME DOCUMENT START ===
+${documentContent}
+=== TEKTIME DOCUMENT END ===`;
+
+    const messages = [
+      { role: "system", content: systemInstruction },
+      ...conversationHistory
+    ];
+
+    removeWelcome();
+    const botDiv = document.createElement("div");
+    botDiv.className = "message bot-message";
+    chatContainer.appendChild(botDiv);
+    chatContainer.scrollTop = chatContainer.scrollHeight;
+
+    try {
+      const res = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ messages })
+      });
+
+      if (!res.ok) {
+        const errData = await res.json();
+        throw new Error(errData.error || "Errore API OpenRouter");
+      }
+
+      const reader = res.body.getReader();
+      const decoder = new TextDecoder();
+      let fullReply = "";
+
+      while (true) {
+        const { done, value } = await reader.read();
+        if (done) break;
+        
+        const chunk = decoder.decode(value, { stream: true });
+        const lines = chunk.split("\n");
+        
+        for (const line of lines) {
+          if (line.startsWith("data: ")) {
+            const dataStr = line.slice(6).trim();
+            if (dataStr === "[DONE]") continue;
+            
             try {
-              const json = JSON.parse(data);
-              const token = json.choices?.[0]?.delta?.content;
-              if (token) {
-                if (!started) {
-                  started = true;
-                  removeTyping();
-                  botDiv.style.display = "";
-                }
-                fullReply += token;
-                botDiv.textContent = fullReply;
-                chatContainer.scrollTop = chatContainer.scrollHeight;
-              }
-            } catch (_) {
-              /* riga non valida */
-            }
+              const data = JSON.parse(dataStr);
+              const content = data.choices?.[0]?.delta?.content || "";
+              fullReply += content;
+              botDiv.textContent = fullReply;
+              chatContainer.scrollTop = chatContainer.scrollHeight;
+            } catch (e) {}
           }
         }
-
-        reader.releaseLock();
-        botDiv.classList.remove("streaming");
-        removeTyping();
-
-        if (fullReply) {
-          botDiv.innerHTML = formatMarkdown(fullReply);
-          chatContainer.scrollTop = chatContainer.scrollHeight;
-          conversationHistory.push({ role: "user", content: text });
-          conversationHistory.push({ role: "assistant", content: fullReply });
-          if (conversationHistory.length > 20) {
-            conversationHistory = conversationHistory.slice(-20);
-          }
-        } else {
-          botDiv.style.display = "";
-          botDiv.textContent = "Risposta vuota ricevuta.";
-          botDiv.className = "message error-message";
-        }
-      } catch (e) {
-        removeTyping();
-        addMessage("Errore: " + e.message, "error");
-      } finally {
-        sendBtn.disabled = false;
       }
+
+      conversationHistory.push({ role: "assistant", content: fullReply });
+      if (conversationHistory.length > 20) {
+        conversationHistory = conversationHistory.slice(-20);
+      }
+
+    } catch (e) {
+      botDiv.textContent = "⚠️ Errore: " + e.message;
+      botDiv.className = "message error-message";
+      conversationHistory.pop();
+    } finally {
+      sendBtn.disabled = false;
+      userInput.focus();
     }
+  }
 
-    userInput.addEventListener("input", () => {
-      userInput.style.height = "auto";
-      userInput.style.height = Math.min(userInput.scrollHeight, 100) + "px";
-    });
+  userInput.addEventListener("input", () => {
+    userInput.style.height = "auto";
+    userInput.style.height = Math.min(userInput.scrollHeight, 120) + "px";
+  });
 
-    userInput.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" && !e.shiftKey) {
-        e.preventDefault();
-        sendMessage();
-      }
-    });
+  userInput.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) {
+      e.preventDefault();
+      sendMessage();
+    }
+  });
 
-    sendBtn.addEventListener("click", sendMessage);
-    loadDocument();
-  </script>
+  sendBtn.addEventListener("click", sendMessage);
+
+  loadDocument();
+</script>
+
 </body>
 </html>

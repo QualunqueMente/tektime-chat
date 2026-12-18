@@ -23,16 +23,11 @@ export default async function handler(req, res) {
         "X-Title": "Tektime Assistant"
       },
       body: JSON.stringify({
-        // modello principale
-        model: "openai/gpt-oss-120b:free",
-
-        // catena di fallback in ordine di priorità
+        model: "nvidia/nemotron-3-ultra-550b-a55b:free",
         models: [
-          "nvidia/nemotron-3-super-120b-a12b:free",
-          "z-ai/glm-4.5-air:free",
-		  "openrouter/free"
+          "~z-ai/glm-latest:free",
+          "openrouter/free"
         ],
-
         messages,
         temperature: 0.15,
         max_tokens: 2048,
@@ -42,30 +37,24 @@ export default async function handler(req, res) {
 
     if (!upstream.ok) {
       const err = await upstream.json();
-      return res
-        .status(upstream.status)
-        .json({ error: err.error?.message || "Errore OpenRouter" });
+      return res.status(upstream.status).json({ error: err.error?.message || "Errore OpenRouter" });
     }
 
-    // Passa gli header SSE al browser
     res.setHeader("Content-Type", "text/event-stream");
     res.setHeader("Cache-Control", "no-cache");
     res.setHeader("Connection", "keep-alive");
     res.setHeader("X-Accel-Buffering", "no");
 
-    // Pipe dello stream direttamente al browser
     const reader = upstream.body.getReader();
     const decoder = new TextDecoder();
-
+    
     while (true) {
       const { done, value } = await reader.read();
       if (done) break;
       const chunk = decoder.decode(value, { stream: true });
       res.write(chunk);
     }
-
     res.end();
-
   } catch (e) {
     if (!res.headersSent) {
       res.status(500).json({ error: "Errore server: " + e.message });
